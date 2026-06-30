@@ -1,0 +1,14 @@
+﻿@using RefitExample.Consumer.Controllers
+
+@model AllItemsModel;
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+@foreach (var item in Model.Items)
+{
+    <div class="text-center">
+        <h1 class="display-4">@item.Name</h1>
+    </div>
+}

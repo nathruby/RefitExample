@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RefitExample.Api.Client/RefitExample.Api.Client.csproj" />
+  <Project Path="RefitExample.Api/RefitExample.Api.csproj" Id="323e42ab-2eca-43b0-a148-1b1943cf9425" />
+  <Project Path="RefitExample.Consumer/RefitExample.Consumer.csproj" Id="899de9be-1370-48c3-b10e-d6ab6bd75906" />
+</Solution>
