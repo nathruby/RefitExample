@@ -1,5 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 using Refit;
+using Refit.Documentation;
 using RefitExample.Api.Client.Interfaces;
 using RefitExample.Api.Client.Services;
 using System;
@@ -17,7 +18,7 @@ namespace RefitExample.Api.Client.Extensions
 
         public static void RegisterItemsApiClient(this IServiceCollection services)
         {
-            services.AddRefitClient<IItemsApi>()
+            services.AddRefitGeneratedClient<IItemsApi>(ItemJsonContext.Default)
                 .ConfigureHttpClient(x => x.BaseAddress = new Uri("https://localhost:7025"));
         }
     }
